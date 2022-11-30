@@ -1,12 +1,23 @@
 # 1.0  Data (Dataset or Web page) 
-### 1.1	What data are you planning to use? 
+### 1.1	What data are you planning to use?
+The data that will be used is the Port Authority Monthly On Time Performance by Route data provided by data.gov here
+https://catalog.data.gov/dataset/port-authority-monthly-on-time-performance-by-route
+
 ### 1.2	How did you obtain your data (or do you plan to scrape or retrieve via API?)
+For this project the data will be downloaded and included in the project. The data could be downloaded directly from data.gov in the application, but since the application can be run in a Docker container it makes more sense to bundle everything together.
+
 ### 1.3	How many columns exist in your dataset and what are the column names (either before or after cleaning)?
+There are 10 columns in the dataset.
+
 ### 1.4	How many rows are there in your dataset?
+There are 16236 rows in the dataset.
 
 # 2.0  Data Source 
 ### 2.1	Where did you find your dataset, and/or from what website will you scrape or retrieve data with an API?
+The datasource is available for download from data.gov here https://catalog.data.gov/dataset/port-authority-monthly-on-time-performance-by-route
+
 ### 2.2	Why did you select this data source, and what were your alternatives?
+This data source seemed to be a good fit for a final project. It has well defined continuous and categorical variables, enough data to have statistical significance, but not too many to be difficult to work with. Most importantly it is something that is relatable.
 
 # 3.0  Data Condition
 ### 3.1	Is your dataset in immediately usable condition, or must you define a data preparation pipeline to prepare the data for analysis?  Please describe, including all cleaning and other prep that must be done.
