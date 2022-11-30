@@ -21,10 +21,14 @@ This data source seemed to be a good fit for a final project. It has well define
 
 # 3.0  Data Condition
 ### 3.1	Is your dataset in immediately usable condition, or must you define a data preparation pipeline to prepare the data for analysis?  Please describe, including all cleaning and other prep that must be done.
+The dataset is in a usable condition.
 ### 3.2	If you will prepare the data outside R, please state the environment/cleaning tool(s) you will use.
+No outside data preparation is required
 
 # 4.0  Software Tool(s) 
 ### 4.1	If not R Studio, what IDE will you use?
+RStudio will be used to develop this application
+
 ### 4.2	List the R packages or auxiliary programs you will use. Describe any other software you will need.
 
 # 5.0  Data Exploration Plan   
