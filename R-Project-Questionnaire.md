@@ -65,7 +65,8 @@ The goal of this project is to construct something that someone would want to us
 
 # 7.0  Audience 
 ### 7.1	You should select your "target audience" for the final presentation you will make to the class after your exploration is complete.  Be specific, including describing the special interest your "audience" has in the topic and the power they have to influence your objective and the outcome.
- - The target audience is the public using the Port Authority public transportation. The latest on time percent is included so a rider can look up their route and see how likely they are to be on time.
+The target audience is the public using the Port Authority public transportation. The latest on time percent is included so a rider can look up their route and see how likely they are to be on time.
 
 # 8.0  Outcome
 ### 8.1	What would you like your "audience" to do as a result of viewing your presentation? Be specific about any action you intend to incite. 
+For the public transportation riding public viewing this application the action that I would like for them to take is to be patient. The buses are only around 70% on time and the light rail not much better.
