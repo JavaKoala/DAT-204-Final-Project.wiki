@@ -55,11 +55,17 @@ In terms of the data analysis the questions to be answered are:
  - What is a route's current on time percent?
  - What factors drive a route's on time percent?
  - How is the on time percentage changing over time?
+In terms of the project:
+ - Gain an understanding of how web applications in R work
+ - Learn how to create containers for R applications
+ - Learn how to implement a testing framework and write tests in R
 
 ### 6.2	Do you have any specific goals?
+The goal of this project is to construct something that someone would want to use. Hopefully something easily deployed and interactive.
 
 # 7.0  Audience 
 ### 7.1	You should select your "target audience" for the final presentation you will make to the class after your exploration is complete.  Be specific, including describing the special interest your "audience" has in the topic and the power they have to influence your objective and the outcome.
+ - The target audience is the public using the Port Authority public transportation. The latest on time percent is included so a rider can look up their route and see how likely they are to be on time.
 
 # 8.0  Outcome
 ### 8.1	What would you like your "audience" to do as a result of viewing your presentation? Be specific about any action you intend to incite. 
