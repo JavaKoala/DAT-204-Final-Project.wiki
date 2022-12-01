@@ -38,10 +38,24 @@ This project with primarily use 4 software packages:
 
 # 5.0  Data Exploration Plan   
 ### 5.1	Have you identified a hyposthesis; are there any questions you would like your data to answer?
+Initially there were several questions to answer wit this project
+1. What is the normal on time percentage for a route?
+2. How do the different data collection mechanisms compare?
+3. How do light rail and bus compare in terms of on time percentage?
+ 
 ### 5.2	How do you plan to explore your data?  Please list the steps you plan to take, even if you may modify them during the exploration phase.
+The initial data exploration steps are
+1. Plot each route's on time percentage by month
+2. Plot each routes on time percent by data source
+3. Group the bus and light rail on time percentages together and plot them over time
 
 # 6.0  Objective
 ### 6.1	What do you hope to achieve by undertaking this project?
+In terms of the data analysis the questions to be answered are:
+ - What is a route's current on time percent?
+ - What factors drive a route's on time percent?
+ - How is the on time percentage changing over time?
+
 ### 6.2	Do you have any specific goals?
 
 # 7.0  Audience 
