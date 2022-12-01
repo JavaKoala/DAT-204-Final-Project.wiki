@@ -30,6 +30,11 @@ No outside data preparation is required
 RStudio will be used to develop this application
 
 ### 4.2	List the R packages or auxiliary programs you will use. Describe any other software you will need.
+This project with primarily use 4 software packages:
+1. Shiny - Shiny is a web application framework for R. It will be for the web application portion of the application. https://shiny.rstudio.com/
+2. Tidyverse - The readr packed will be used for importing the csv, dplyr will be used for transforming the data, and ggplot2 will be used for plotting the data https://www.tidyverse.org/
+3. Testthat - Testing library https://testthat.r-lib.org/
+4. Docker - Used for containerizing the application https://www.docker.com/ 
 
 # 5.0  Data Exploration Plan   
 ### 5.1	Have you identified a hyposthesis; are there any questions you would like your data to answer?
